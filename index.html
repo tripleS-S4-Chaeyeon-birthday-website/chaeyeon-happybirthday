@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HAPPY S4 CHAEYEON DAY 🎂 | tripleS WAV</title>
-<link rel="icon" href="data:image/svg+xml,svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%%3Etext y=%22.9em%22 font-size=%2290%22>✨/text>/svg>">  <style>
+  <title>Fan Wavsite | tripleS S4 Chaeyeon</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100% আয়োজন%3E<text y=%22.9em%22 font-size=%2290%22>✨</text></svg>">  
+  <style>
     @font-face {
       font-family: 'BusanDandiMyeongjo';
       src: url('https://cdn.jsdelivr.net/gh/Project-Noonnu/2610132210@l-2/l/부산단디명조L.woff2') format('woff2');
@@ -49,7 +50,6 @@
       overflow-x: hidden;
     }
 
-    /* 폭죽 이펙트용 전체 화면 캔버스 */
     #confettiCanvas {
       position: fixed;
       top: 0;
@@ -75,9 +75,28 @@
 
     .logo {
       font-weight: 700;
-      font-size: 1.3rem;
+      font-size: 1.2rem;
       letter-spacing: 1px;
       color: var(--primary);
+    }
+
+    /* 헤더 링크 메뉴 스타일 */
+    .header-links {
+      display: flex;
+      gap: 15px;
+      align-items: center;
+    }
+
+    .header-links a {
+      color: var(--text-sub);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .header-links a:hover {
+      color: var(--accent);
     }
 
     .badge {
@@ -85,21 +104,21 @@
       color: var(--accent);
       padding: 5px 12px;
       border-radius: 20px;
-      font-size: 0.85rem;
+      font-size: 0.8rem;
       font-weight: 700;
       border: 1px solid var(--primary);
     }
 
     .hero {
       text-align: center;
-      padding: 60px 20px 30px;
+      padding: 40px 20px 20px;
       background: radial-gradient(circle at top, rgba(137, 196, 65, 0.2), transparent 70%);
     }
 
     .hero h1 {
-      font-size: 3rem;
+      font-size: 2.8rem;
       font-weight: 700;
-      margin-bottom: 12px;
+      margin-bottom: 8px;
       background: linear-gradient(135deg, #fff 30%, var(--accent) 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
@@ -107,26 +126,50 @@
 
     .hero p {
       color: var(--text-sub);
-      font-size: 1.15rem;
+      font-size: 1.05rem;
       font-weight: 300;
-      margin-bottom: 35px;
+      margin-bottom: 20px;
+    }
+
+    /* D-Day 카운트다운 배너 바 */
+    .dday-banner {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-bottom: 25px;
+      flex-wrap: wrap;
+    }
+
+    .dday-chip {
+      background: var(--card-bg);
+      border: 1px solid #30363D;
+      padding: 8px 16px;
+      border-radius: 12px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--text-main);
+    }
+
+    .dday-chip span {
+      color: var(--accent);
+      font-weight: 700;
     }
 
     .objekt-container {
       display: flex;
       justify-content: center;
-      margin: 20px 0 30px;
+      margin: 10px 0 20px;
       perspective: 1000px;
     }
 
     .objekt-card {
-      width: 290px;
-      height: 430px;
+      width: 260px;
+      height: 380px;
       background: linear-gradient(145deg, #1f2933, #11161d);
       border-radius: 18px;
       border: 2px solid var(--primary);
       box-shadow: 0 15px 35px rgba(137, 196, 65, 0.25);
-      padding: 16px;
+      padding: 14px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -135,31 +178,19 @@
       overflow: hidden;
     }
 
-    .objekt-card::before {
-      content: "";
-      position: absolute;
-      top: -50%;
-      left: -50%;
-      width: 200%;
-      height: 200%;
-      background: linear-gradient(45deg, transparent 40%, rgba(255,255,255,0.15) 50%, transparent 60%);
-      transform: rotate(25deg);
-      pointer-events: none;
-    }
-
     .objekt-header {
       display: flex;
       justify-content: space-between;
-      font-size: 0.85rem;
+      font-size: 0.8rem;
       font-weight: 700;
       color: var(--accent);
     }
 
     .objekt-photo {
       width: 100%;
-      height: 310px;
+      height: 270px;
       background: #182216;
-      border-radius: 12px;
+      border-radius: 10px;
       overflow: hidden;
       border: 1px solid rgba(137, 196, 65, 0.3);
     }
@@ -176,41 +207,43 @@
       justify-content: space-between;
       align-items: center;
       font-weight: 700;
-      font-size: 0.95rem;
+      font-size: 0.9rem;
     }
 
     .container {
-      max-width: 540px;
+      max-width: 600px;
       margin: 0 auto;
       padding: 10px 20px 80px;
+      display: flex;
+      flex-direction: column;
+      gap: 25px;
     }
 
     .box {
       background: var(--card-bg);
       border: 1px solid #30363D;
       border-radius: 16px;
-      padding: 30px 25px;
+      padding: 25px 20px;
       text-align: center;
       transition: box-shadow 0.3s ease, border-color 0.3s ease;
     }
 
-    /* 촛불 켜졌을 때 은은한 불빛 글로우 이펙트 */
     .box.glow-active {
       border-color: #FFD166;
       box-shadow: 0 0 25px rgba(255, 209, 102, 0.25);
     }
 
     .box h2 {
-      font-size: 1.4rem;
+      font-size: 1.3rem;
       font-weight: 700;
-      margin-bottom: 10px;
+      margin-bottom: 8px;
       color: var(--accent);
     }
 
-    /* 케이크 & 불꽃 애니메이션 */
+    /* 케이크 영역 */
     .cake-area {
-      font-size: 4.8rem;
-      margin: 18px 0;
+      font-size: 4.2rem;
+      margin: 15px 0;
       cursor: pointer;
       user-select: none;
       display: inline-block;
@@ -219,7 +252,7 @@
 
     .cake-area.lit {
       animation: candleFlicker 1.2s infinite alternate ease-in-out;
-      filter: drop-shadow(0 0 15px rgba(255, 190, 11, 0.7));
+      filter: drop-shadow(0 0 12px rgba(255, 190, 11, 0.7));
     }
 
     .cake-area.pop {
@@ -227,8 +260,8 @@
     }
 
     @keyframes candleFlicker {
-      0% { transform: scale(1) rotate(-1deg); filter: drop-shadow(0 0 12px rgba(255, 190, 11, 0.6)); }
-      100% { transform: scale(1.06) rotate(1deg); filter: drop-shadow(0 0 24px rgba(255, 190, 11, 0.95)); }
+      0% { transform: scale(1) rotate(-1deg); filter: drop-shadow(0 0 10px rgba(255, 190, 11, 0.6)); }
+      100% { transform: scale(1.06) rotate(1deg); filter: drop-shadow(0 0 20px rgba(255, 190, 11, 0.95)); }
     }
 
     @keyframes cakePop {
@@ -237,39 +270,137 @@
       100% { transform: scale(1); }
     }
 
+    /* 가챠 영역 스타일 */
+    .gacha-result {
+      margin-top: 15px;
+      background: #11161d;
+      border: 1px dashed var(--primary);
+      border-radius: 12px;
+      padding: 15px;
+      font-size: 0.95rem;
+      color: var(--text-main);
+      min-height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .btn {
+      background: var(--primary);
+      color: #0D1117;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      margin-top: 12px;
+      transition: background 0.2s, transform 0.1s;
+    }
+
+    .btn:hover {
+      background: var(--accent);
+    }
+
+    .btn:active {
+      transform: scale(0.96);
+    }
+
+    /* 방명록 입력폼 스타일 */
+    .guestbook-form {
+      display: flex;
+      gap: 8px;
+      margin-top: 15px;
+    }
+
+    .guestbook-input {
+      flex: 1;
+      background: #11161d;
+      border: 1px solid #30363D;
+      border-radius: 8px;
+      padding: 10px 14px;
+      color: var(--text-main);
+      font-size: 0.9rem;
+      outline: none;
+    }
+
+    .guestbook-input:focus {
+      border-color: var(--primary);
+    }
+
+    .messages-list {
+      margin-top: 15px;
+      max-height: 150px;
+      overflow-y: auto;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .message-item {
+      background: #11161d;
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      border-left: 3px solid var(--primary);
+    }
+
     footer {
       text-align: center;
       padding: 30px;
       color: var(--text-sub);
-      font-size: 0.9rem;
+      font-size: 0.85rem;
       font-weight: 300;
       border-top: 1px solid #21262D;
+    }
+    /* 모바일 화면(폭 768px 이하)일 때 헤더 반응형 조정 */
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        gap: 12px;
+        padding: 15px 20px;
+      }
+      .header-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px 12px;
+      }
     }
   </style>
 </head>
 <body>
 
-  <!-- 폭죽 파티클 캔버스 -->
   <canvas id="confettiCanvas"></canvas>
 
   <header>
     <div class="logo">tripleS // S4 CHAEYEON</div>
-    <div class="badge">12.04 BIRTHDAY SPECIAL</div>
+    <div class="header-links">
+      <a href="https://www.youtube.com/channel/UC6vdeY4HiiAIBsb4JpYex3Q" target="_blank">13년차 신인 김채연(Youtube)</a>
+      <a href="https://www.instagram.com/tripleschaeyeon_/?hl=ko" target="_blank">instagram</a>
+      <a href="https://www.youtube.com/channel/UCJnL-TBcsYrF2SLs7tmiC8Q" target="_blank">tripleS-official-Youtube</a>
+      <div class="badge">WAV ARCHIVE</div>
+    </div>
   </header>
 
   <section class="hero">
-    <h1>HAPPY CHAEYEON DAY!</h1>
-    <p>트리플에스의 비타민이자 분위기 메이커, S4 김채연의 생일을 진심으로 축하합니다 💚</p>
+    <h1>Fan Wavsite</h1>
+    <p>트리플에스의 비타민이자 분위기 메이커, S4 김채연의 영구 아카이브 공간</p>
+
+    <!-- D-Day 및 생일 남은 일수 배너 -->
+    <div class="dday-banner">
+      <div class="dday-chip" id="debutDday">데뷔 <span id="debutCount">D-Day</span></div>
+      <div class="dday-chip" id="bdayDday">채연 생일까지 <span id="bdayCount">D-Day</span></div>
+    </div>
 
     <div class="objekt-container">
       <div class="objekt-card" id="objektCard">
         <div class="objekt-header">
           <span>tripleS Objekt</span>
-          <span>S4 // #1204</span>
+          <span>S4 // #261204</span>
         </div>
         <div class="objekt-photo">
-          <!-- ↓ 아래 src="" 안에 같은 폴더에 넣은 채연이 사진 파일명(예: chaeyeon.jpg)을 입력하세요 -->
-          <img src="chaeyeon's birthday website.jpeg" alt="김채연 생일사진">
+          <img src="스크린샷 2026-12-05 194008.png" alt="김채연 사진">
         </div>
         <div class="objekt-footer">
           <span>KIM CHAEYEON</span>
@@ -279,24 +410,81 @@
   </section>
 
   <main class="container">
+    <!-- 1. 케이크 소원 켜기/끄기 박스 -->
     <div class="box glow-active" id="cakeBox">
-      <h2>🎂 생일 케이크 소원 빌기</h2>
-      <p style="font-size: 0.95rem; font-weight: 300; color: var(--text-sub);">
-        케이크를 클릭해서 촛불을 끄고 축하 폭죽을 터뜨려보세요!
+      <h2>🎂 생일 케이크 소원 빌기(26.12.04 추가)</h2>
+      <p style="font-size: 0.9rem; font-weight: 300; color: var(--text-sub);">
+        케이크를 클릭해서 촛불을 끄고 폭죽을 터뜨려보세요!
       </p>
       <div class="cake-area lit" id="cakeBtn" onclick="blowCandle()">🎂🕯️</div>
-      <p id="candleStatus" style="font-weight: 500; color: #FFD166;">
-        촛불이 활활 타오르는 중! (클릭해서 불 끄기!)
+      <p id="candleStatus" style="font-weight: 500; color: #FFD166; font-size: 0.9rem;">
+        촛불이 타오르는 중! (클릭해서 불 끄기)
       </p>
+    </div>
+
+    <!-- 2. 랜덤 채연 모멘트 뽑기 -->
+    <div class="box">
+      <h2>✨ 랜덤 채연 모멘트 뽑기</h2>
+      <p style="font-size: 0.9rem; font-weight: 300; color: var(--text-sub);">
+        버튼을 눌러 오늘의 레전드 순간이나 멘트를 확인해보세요!
+      </p>
+      <div class="gacha-result" id="gachaResult">
+        "버튼을 눌러 채연이의 매력을 뽑아보세요 💚"
+      </div>
+      <button class="btn" onclick="drawGacha()">랜덤 뽑기 시작!</button>
+    </div>
+
+    <!-- 3. WAV 한줄 방명록 -->
+    <div class="box">
+      <h2>💌한줄 방명록</h2>
+      <p style="font-size: 0.9rem; font-weight: 300; color: var(--text-sub);">
+        개발자를 위한 따뜻한 한마디와 피드백 남겨주세요!
+      </p>
+      <div class="guestbook-form">
+        <input type="text" id="guestInput" class="guestbook-input" placeholder="응원 메시지를 입력하세요..." onkeypress="if(event.key === 'Enter') addMessage()">
+        <button class="btn" style="margin-top:0;" onclick="addMessage()">등록</button>
+      </div>
+      <div class="messages-list" id="messagesList">
+        <!-- 자바스크립트로 동적 로드됨 -->
+      </div>
     </div>
   </main>
 
   <footer>
-    Made for tripleS S4 Kim Chaeyeon 🎂</n></n>Font: 부산단디명조 (BusanDandiMyeongjo) · Image Source: Vibrary </n>Coded with Gemini
+    Made for tripleS S4 Kim Chaeyeon 💚<br>
+    Fan Wavsite Permanent Archive
   </footer>
 
   <script>
-    // 1. 오브젝트 카드 3D 마우스 틸트 효과
+    // 0. D-Day 계산 로직 (데뷔일 & 생일)
+    function updateDdays() {
+      const today = new Date();
+      
+      // 트리플에스 데뷔일 예시 (2023년 2월 13일 기준)
+      const debutDate = new Date(2023, 1, 13); // 월은 0부터 시작하므로 1 = 2월
+      const diffTimeDebut = today - debutDate;
+      const diffDaysDebut = Math.floor(diffTimeDebut / (1000 * 60 * 60 * 24));
+      document.getElementById('debutCount').textContent = `D+${diffDaysDebut}`;
+
+      // 채연이 생일 (12월 4일) 계산
+      const currentYear = today.getFullYear();
+      let bday = new Date(currentYear, 11, 4); // 11 = 12월
+      if (today > bday) {
+        // 올해 생일 지났으면 내년 생일로 계산
+        bday.setFullYear(currentYear + 1);
+      }
+      const diffTimeBday = bday - today;
+      const diffDaysBday = Math.ceil(diffTimeBday / (1000 * 60 * 60 * 24));
+      
+      if (diffDaysBday === 0) {
+        document.getElementById('bdayCount').textContent = `D-Day (오늘 생일! 🎉)`;
+      } else {
+        document.getElementById('bdayCount').textContent = `D-${diffDaysBday}`;
+      }
+    }
+    updateDdays();
+
+    // 1. 3D 틸트 효과
     const card = document.getElementById('objektCard');
     card.addEventListener('mousemove', (e) => {
       const rect = card.getBoundingClientRect();
@@ -308,12 +496,11 @@
       const rotateY = ((x - centerX) / centerX) * 12;
       card.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
     });
-
     card.addEventListener('mouseleave', () => {
       card.style.transform = `rotateX(0deg) rotateY(0deg)`;
     });
 
-    // 2. 폭죽 파티클 엔진 (Canvas)
+    // 2. 폭죽 파티클 엔진
     const canvas = document.getElementById('confettiCanvas');
     const ctx = canvas.getContext('2d');
     let particles = [];
@@ -330,18 +517,18 @@
       const originX = window.innerWidth / 2;
       const originY = window.innerHeight / 2;
 
-      for (let i = 0; i < 120; i++) {
+      for (let i = 0; i < 100; i++) {
         const angle = Math.random() * Math.PI * 2;
-        const speed = Math.random() * 12 + 4;
+        const speed = Math.random() * 10 + 3;
         particles.push({
           x: originX,
           y: originY,
           vx: Math.cos(angle) * speed,
-          vy: Math.sin(angle) * speed - 4,
-          size: Math.random() * 8 + 4,
+          vy: Math.sin(angle) * speed - 3,
+          size: Math.random() * 7 + 3,
           color: colors[Math.floor(Math.random() * colors.length)],
           alpha: 1,
-          decay: Math.random() * 0.015 + 0.01,
+          decay: Math.random() * 0.02 + 0.01,
           rotation: Math.random() * 360,
           rotSpeed: (Math.random() - 0.5) * 10
         });
@@ -354,7 +541,7 @@
         const p = particles[i];
         p.x += p.vx;
         p.y += p.vy;
-        p.vy += 0.25;
+        p.vy += 0.2;
         p.vx *= 0.98;
         p.alpha -= p.decay;
         p.rotation += p.rotSpeed;
@@ -376,7 +563,7 @@
     }
     animateParticles();
 
-    // 3. 촛불 끄기 & 폭죽 트리거 인터랙션
+    // 3. 촛불 끄기 인터랙션
     let isLit = true;
     function blowCandle() {
       const cakeBtn = document.getElementById('cakeBtn');
@@ -392,7 +579,7 @@
         cakeBtn.classList.remove('lit');
         cakeBox.classList.remove('glow-active');
         status.style.color = '#B4F056';
-        status.textContent = '후~ 촛불 끄기 성공! 채연아 생일 축하해!! 💚';
+        status.textContent = '후~ 채연이 최고!! 💚';
         launchFireworks();
         isLit = false;
       } else {
@@ -404,7 +591,61 @@
         isLit = true;
       }
     }
+
+    // 4. 랜덤 채연 모멘트 (가챠) 데이터
+    const gachaPool = [
+      "🍀 트리플에스의 영원한 비타민, 인간 비타민 S4 김채연!",
+      "🎤 무대 위에서는 카리스마 폭발, 내려오면 세상 귀여운 댕댕이 모먼트",
+      "🌟 '오늘도 채연이 덕분에 웃는다' - 모든 WAV의 공통 속마음",
+      "💫 데뷔부터 지금까지 눈부시게 성장해 온 우리의 자랑스러운 채연이",
+      "💚 'WAV 사랑해!' 팬사랑 가득한 채연이의 눈웃음 장착 완료",
+      "🔥 지치지 않는 에너지 메이커! 오늘도 채연이 보고 파워 충전 완료!"
+    ];
+
+    function drawGacha() {
+      const resultBox = document.getElementById('gachaResult');
+      const randomIndex = Math.floor(Math.random() * gachaPool.length);
+      resultBox.style.opacity = 0;
+      setTimeout(() => {
+        resultBox.textContent = gachaPool[randomIndex];
+        resultBox.style.opacity = 1;
+      }, 150);
+    }
+
+    // 5. 방명록 (LocalStorage 기반 유지)
+    const STORAGE_KEY = 'wav_guestbook_messages';
+
+    function loadMessages() {
+      const listContainer = document.getElementById('messagesList');
+      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY)) || ["테스트용 글"
+      ];
+      
+      listContainer.innerHTML = '';
+      saved.forEach(msg => {
+        const div = document.createElement('div');
+        div.className = 'message-item';
+        div.textContent = msg;
+        listContainer.appendChild(div);
+      });
+    }
+
+    function addMessage() {
+      const input = document.getElementById('guestInput');
+      const text = input.value.trim();
+      if (!text) return;
+
+      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY)) || [
+        "테스트용 글"
+      ];
+
+      saved.unshift(text);
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(saved));
+      
+      input.value = '';
+      loadMessages();
+    }
+
+    loadMessages();
   </script>
 </body>
-
 </html>
